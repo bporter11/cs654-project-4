@@ -21,13 +21,13 @@ from typing import Any, Dict, Iterable, List, Sequence
 
 import numpy as np
 
-import agent_q_learning as aq
-import flappy_bird_env as fbe
-from agent_q_learning import QLearningAgent
+from src import agent_q_learning as aq
+from src import flappy_bird_env as fbe
+from src.agent_q_learning import QLearningAgent
 
 BASE_DISCRETIZE = aq.discretize
-from flappy_bird_env import FlappyBirdEnv
-from environment import Environment
+from src.flappy_bird_env import FlappyBirdEnv
+from src.environment import Environment
 
 try:
     import matplotlib

@@ -6,13 +6,13 @@ responsibilities:
 
 | File | Responsibility |
 | --- | --- |
-| `flappy_bird_env.py` | Game physics, pipes, collisions, observations, rewards, and rendering |
-| `environment.py` | Small project wrapper around the Gymnasium environment |
+| `src/flappy_bird_env.py` | Game physics, pipes, collisions, observations, rewards, and rendering |
+| `src/environment.py` | Small project wrapper around the Gymnasium environment |
 | `agent.py` | Base agent interface |
-| `agent_q_learning.py` | State discretization and tabular Q-learning |
+| `src/agent_q_learning.py` | State discretization and tabular Q-learning |
 | `argument.py` | Command-line options |
-| `experiments.py` | Training, evaluation, and experiment configurations |
-| `plotting.py` | Learning curves and JSON output |
+| `src/experiments.py` | Training, evaluation, and experiment configurations |
+| `src/plotting.py` | Learning curves and JSON output |
 | `main.py` | Command-line entry point |
 | `flappy_rl.py` | Compatibility launcher for the original command |
 

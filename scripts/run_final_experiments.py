@@ -2,9 +2,9 @@ import os, json, csv, time, shutil
 from concurrent.futures import ProcessPoolExecutor, as_completed
 import numpy as np
 
-from experiments import CONFIGURATIONS, evaluate
-from environment import Environment
-from agent_q_learning import QLearningAgent
+from src.experiments import CONFIGURATIONS, evaluate
+from src.environment import Environment
+from src.agent_q_learning import QLearningAgent
 
 OUT = "final_results_20261130"
 EPISODES = 10000

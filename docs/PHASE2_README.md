@@ -14,13 +14,13 @@ This phase adds follow-up experiments for the Flappy Bird reinforcement-learning
 
 ## Smoke test
 
-    python phase2_experiments.py --configs baseline reduced_state shaping_distance --episodes 100 --eval-episodes 5 --seeds 0 --skip-dqn --output-dir phase2_smoke
+    python -m src.phase2_experiments --configs baseline reduced_state shaping_distance --episodes 100 --eval-episodes 5 --seeds 0 --skip-dqn --output-dir phase2_smoke
 
 ## Multi-seed Phase 2 run
 
 The runner defaults to a practical cluster-sized run. Increase --episodes to 10000 for the final full-budget experiment.
 
-    python phase2_experiments.py --configs baseline reduced_state shaping_distance shaping_survival shaping_balanced robustness dqn --episodes 3000 --dqn-episodes 1500 --eval-episodes 20 --seeds 0 1 2 3 4 --output-dir phase2_results
+    python -m src.phase2_experiments --configs baseline reduced_state shaping_distance shaping_survival shaping_balanced robustness dqn --episodes 3000 --dqn-episodes 1500 --eval-episodes 20 --seeds 0 1 2 3 4 --output-dir results/phase2/local_run
 
 Use --skip-dqn if PyTorch is not installed or if only the tabular comparisons are needed.
 

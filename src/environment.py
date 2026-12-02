@@ -8,7 +8,7 @@ Atari project while keeping the actual Flappy Bird mechanics in
 import numpy as np
 import gymnasium as gym
 
-from flappy_bird_env import FlappyBirdEnv
+from src.flappy_bird_env import FlappyBirdEnv
 
 
 class Environment:

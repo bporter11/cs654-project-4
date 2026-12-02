@@ -8,8 +8,8 @@ from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 
 
-ROOT = Path('/workspace/scratch/ae7a5447f974')
-OUT = ROOT / 'CS654_Project4_Final_Report_Updated_Phase2.docx'
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'reports' / 'final' / 'CS654_Project4_Final_Report_Updated_Phase2.docx'
 P1_CURVES = ROOT / 'upload' / 'learning_curves.png'
 P1_CONFIG = ROOT / 'upload' / 'configuration_comparison.png'
 P2_CURVES = ROOT / 'upload' / 'phase2_learning_curves.png'

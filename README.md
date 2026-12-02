@@ -1,84 +1,46 @@
-# Modular Flappy Bird Project
+# CS 654 Project 4: Flappy Bird Reinforcement Learning
 
-The original prototype placed the environment, Q-learning agent, experiments,
-plotting, and command-line runner in one file.  This version separates those
-responsibilities:
+This repository contains the complete project in two phases.
 
-| File | Responsibility |
-| --- | --- |
-| `flappy_bird_env.py` | Game physics, pipes, collisions, observations, rewards, and rendering |
-| `environment.py` | Small project wrapper around the Gymnasium environment |
-| `agent.py` | Base agent interface |
-| `agent_q_learning.py` | State discretization and tabular Q-learning |
-| `argument.py` | Command-line options |
-| `experiments.py` | Training, evaluation, and experiment configurations |
-| `plotting.py` | Learning curves and JSON output |
-| `main.py` | Command-line entry point |
-| `flappy_rl.py` | Compatibility launcher for the original command |
+Phase 1 is the modular tabular Q-learning system, with basic state representations, reward settings, pilot runs, and recorded demonstrations.
 
-## Set up the notebook environment
+Phase 2 contains the extended 20,000-episode experiments, multiple random seeds, confidence intervals, reduced-state tests, reward-shaping comparisons, and the DQN comparison.
 
-If you are using the hosted notebook environment, select the options shown
-below.  The project can run on a CPU, so four GPUs are optional and are not
-required for the tabular Q-learning experiments.
+## Quick start
 
-![Server options for the reinforcement-learning notebook](server_options.png)
-
-Select the reinforcement-learning notebook image and click **Start**.  After
-the notebook server opens, upload or copy all of the project files into the
-same folder, then open a terminal in that folder.
-
-Install the required Python packages:
+From the repository root:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+python main.py --episodes 100 --eval-episodes 10 --seeds 0 --workers 1 --output-dir results/local_smoke --skip-check
 ```
 
-You can check that the files and dependencies work with a short run first:
+Record evaluation videos with:
 
 ```bash
-python main.py --episodes 20 --eval-episodes 2 --seeds 0 --workers 1
+python main.py --episodes 1000 --eval-episodes 20 --seeds 0 --workers 1 --record-video --video-episodes 5 --video-dir media/videos/local_run --output-dir results/local_video --skip-check
 ```
 
-## Run the complete project
+Run Phase 2 with:
 
 ```bash
-python flappy_rl.py
+python -m src.phase2_experiments --configs baseline reduced_state shaping_distance shaping_distance shaping_survival shaping_balanced robustness dqn --episodes 20000 --dqn-episodes 1500 --eval-episodes 20 --seeds 0 1 2 --output-dir results/phase2/local_run --skip-dqn
 ```
 
-To use multiple CPU workers:
+## Layout
 
-```bash
-python main.py --workers 3
-```
+- `main.py`: Phase 1 command-line entry point.
+- `src/`: environment, agents, training, plotting, and Phase 2 code.
+- `scripts/`: experiment, report, and presentation build scripts.
+- `results/phase1/`: pilot, smoke, progress, and video-run outputs.
+- `results/phase2/`: extended runs, aggregates, smoke tests, and logs.
+- `figures/`: Phase 1 charts.
+- `media/videos/`: recorded demonstrations.
+- `media/evidence_frames/`: report screenshots.
+- `reports/progress/`: Stage 2 report.
+- `reports/final/`: final DOCX and PDF report.
+- `presentation/`: final slide deck.
+- `assets/`: setup images.
+- `docs/`: project notes.
 
-## Record evaluation videos
-
-To save five evaluation episodes for each configuration as MP4 files, run:
-
-```bash
-python main.py --record-video --video-episodes 5
-```
-
-The videos are saved in the `videos/` directory. Video recording is performed
-only for the seed-0 evaluation run of each configuration, so the command does
-not create a video for every training episode. Recording automatically uses
-one worker because multiple workers should not write to the same video folder.
-
-If video export reports that MoviePy is missing, install the requirements again:
-
-```bash
-pip install -r requirements.txt
-```
-
-The default run writes `results/pilot.json` and
-`figures/learning_curve.pdf`. Video-enabled runs also write MP4 files to
-`videos/`.
-
-The JSON file contains the scores and experiment statistics.  The PDF file
-contains the training curves for the three Q-learning configurations.
-
-## Progress report
-
-The Stage 2 project progress report and the video-frame evidence are in the
-[`report/`](report/) folder.
+Use the CSV and JSON files in `results/phase2/` as the source of reported measurements. The final comparison uses fixed configurations, multiple seeds, held-out evaluation episodes, and 95% confidence intervals.

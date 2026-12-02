@@ -6,10 +6,10 @@ from multiprocessing import Pool
 import numpy as np
 from gymnasium.utils.env_checker import check_env
 
-from agent_q_learning import QLearningAgent
-from environment import Environment
-from flappy_bird_env import FlappyBirdEnv
-from plotting import save_learning_curve, save_results
+from src.agent_q_learning import QLearningAgent
+from src.environment import Environment
+from src.flappy_bird_env import FlappyBirdEnv
+from src.plotting import save_learning_curve, save_results
 
 
 CONFIGURATIONS = {

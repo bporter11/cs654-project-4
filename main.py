@@ -3,8 +3,8 @@
 import argparse
 import json
 
-from argument import add_arguments
-from experiments import run_experiments
+from src.argument import add_arguments
+from src.experiments import run_experiments
 
 
 def parse_arguments():

@@ -5,7 +5,7 @@ import pickle
 
 import numpy as np
 
-from agent import Agent
+from src.agent import Agent
 
 
 def discretize(observation, state_representation="basic"):

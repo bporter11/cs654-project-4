@@ -1,0 +1,34 @@
+{
+  "random": 0.0,
+  "heuristic": 59.0,
+  "Sparse reward, basic state": {
+    "eval_mean": 0.0,
+    "eval_per_seed": [
+      0.0
+    ],
+    "last500_train_mean": 0.0,
+    "states": [
+      138
+    ]
+  },
+  "Sparse reward, expanded state": {
+    "eval_mean": 0.0,
+    "eval_per_seed": [
+      0.0
+    ],
+    "last500_train_mean": 0.0,
+    "states": [
+      141
+    ]
+  },
+  "Shaped reward, basic state": {
+    "eval_mean": 0.0,
+    "eval_per_seed": [
+      0.0
+    ],
+    "last500_train_mean": 0.0,
+    "states": [
+      151
+    ]
+  }
+}
