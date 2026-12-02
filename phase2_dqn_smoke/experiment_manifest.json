@@ -1,0 +1,13 @@
+{
+  "configs": [
+    "dqn"
+  ],
+  "seeds": [
+    0
+  ],
+  "episodes": 3000,
+  "dqn_episodes": 5,
+  "eval_episodes": 2,
+  "max_steps": 3000,
+  "note": "All values are from real runs in the JupyterHub environment."
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "config": "dqn",
+    "seed": 0,
+    "training_episodes": 5,
+    "evaluation_episodes": 2,
+    "evaluation_score_mean": 0.0,
+    "evaluation_score_best": 0.0,
+    "evaluation_score_median": 0.0,
+    "evaluation_score_std": 0.0,
+    "survival_steps_mean": 0.0,
+    "pipes_passed_mean": 0.0,
+    "training_time_seconds": 0.02058986498741433,
+    "q_states": null,
+    "evaluation_score_samples": [
+      0.0,
+      0.0
+    ],
+    "learning_curve": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "robustness": null
+  }
+]

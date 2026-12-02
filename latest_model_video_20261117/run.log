@@ -1,0 +1,8 @@
+/opt/conda/lib/python3.13/site-packages/gymnasium/wrappers/rendering.py:293: UserWarning: [33mWARN: Overwriting existing videos at /home/jovyan/project 4/cs654-project-4/latest_model_video_20261117 folder (try specifying a different `video_folder` for the `RecordVideo` wrapper if this is not desired)[0m
+  logger.warn(
+{
+  "eval_mean": 40.0,
+  "states": 12502,
+  "train_last100": 30.8
+}
+STATUS:0

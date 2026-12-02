@@ -1,0 +1,22 @@
+{
+  "default": {
+    "score_mean": 45.9,
+    "score_std": 20.452139252410735,
+    "survival_steps_mean": 0.0
+  },
+  "narrow_gap": {
+    "score_mean": 51.85,
+    "score_std": 15.704378370378118,
+    "survival_steps_mean": 0.0
+  },
+  "wider_pipe_spacing": {
+    "score_mean": 43.3,
+    "score_std": 12.771452540725349,
+    "survival_steps_mean": 0.0
+  },
+  "stronger_gravity": {
+    "score_mean": 0.0,
+    "score_std": 0.0,
+    "survival_steps_mean": 0.0
+  }
+}

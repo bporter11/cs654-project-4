@@ -1,0 +1,23 @@
+nohup: ignoring input
+START config=baseline seed=0
+DONE config=baseline seed=0 eval_mean=49.800 states=10856 time=46.9s
+ROBUSTNESS {"default": {"score_mean": 45.9, "score_std": 20.452139252410735, "survival_steps_mean": 0.0}, "narrow_gap": {"score_mean": 51.85, "score_std": 15.704378370378118, "survival_steps_mean": 0.0}, "wider_pipe_spacing": {"score_mean": 43.3, "score_std": 12.771452540725349, "survival_steps_mean": 0.0}, "stronger_gravity": {"score_mean": 0.0, "score_std": 0.0, "survival_steps_mean": 0.0}}
+START config=baseline seed=1
+DONE config=baseline seed=1 eval_mean=49.500 states=10552 time=69.9s
+START config=baseline seed=2
+DONE config=baseline seed=2 eval_mean=28.200 states=10791 time=35.2s
+START config=baseline seed=3
+DONE config=baseline seed=3 eval_mean=50.750 states=10916 time=52.0s
+START config=reduced_state seed=0
+DONE config=reduced_state seed=0 eval_mean=0.000 states=29657 time=6.2s
+START config=reduced_state seed=1
+DONE config=reduced_state seed=1 eval_mean=0.150 states=30789 time=6.2s
+START config=reduced_state seed=2
+DONE config=reduced_state seed=2 eval_mean=0.050 states=29884 time=6.1s
+START config=reduced_state seed=3
+DONE config=reduced_state seed=3 eval_mean=0.000 states=30717 time=6.2s
+START config=shaping_distance seed=0
+DONE config=shaping_distance seed=0 eval_mean=0.250 states=7170 time=4.6s
+START config=shaping_distance seed=1
+DONE config=shaping_distance seed=1 eval_mean=0.250 states=7562 time=4.3s
+START config=shaping_distance seed=2

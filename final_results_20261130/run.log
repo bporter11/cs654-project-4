@@ -1,0 +1,20 @@
+nohup: ignoring input
+/opt/conda/lib/python3.13/site-packages/gymnasium/wrappers/rendering.py:293: UserWarning: [33mWARN: Overwriting existing videos at /home/jovyan/project 4/cs654-project-4/final_results_20261130/videos/sparse_reward_basic_state/seed_0 folder (try specifying a different `video_folder` for the `RecordVideo` wrapper if this is not desired)[0m
+  logger.warn(
+{"configuration": "Sparse reward, basic state", "seed": 0, "evaluation_score_mean": 30.1, "survival_steps_mean": 1580.5333333333333, "training_time_seconds": 225.322}
+{"configuration": "Sparse reward, basic state", "seed": 2, "evaluation_score_mean": 37.1, "survival_steps_mean": 1921.1, "training_time_seconds": 264.478}
+{"configuration": "Sparse reward, basic state", "seed": 1, "evaluation_score_mean": 32.766666666666666, "survival_steps_mean": 1705.2, "training_time_seconds": 281.937}
+/opt/conda/lib/python3.13/site-packages/gymnasium/wrappers/rendering.py:293: UserWarning: [33mWARN: Overwriting existing videos at /home/jovyan/project 4/cs654-project-4/final_results_20261130/videos/sparse_reward_expanded_state/seed_0 folder (try specifying a different `video_folder` for the `RecordVideo` wrapper if this is not desired)[0m
+  logger.warn(
+{"configuration": "Sparse reward, expanded state", "seed": 0, "evaluation_score_mean": 9.7, "survival_steps_mean": 558.0, "training_time_seconds": 66.042}
+{"configuration": "Sparse reward, expanded state", "seed": 1, "evaluation_score_mean": 6.4, "survival_steps_mean": 393.1, "training_time_seconds": 62.377}
+/opt/conda/lib/python3.13/site-packages/gymnasium/wrappers/rendering.py:293: UserWarning: [33mWARN: Overwriting existing videos at /home/jovyan/project 4/cs654-project-4/final_results_20261130/videos/shaped_reward_basic_state/seed_0 folder (try specifying a different `video_folder` for the `RecordVideo` wrapper if this is not desired)[0m
+  logger.warn(
+{"configuration": "Shaped reward, basic state", "seed": 0, "evaluation_score_mean": 2.7666666666666666, "survival_steps_mean": 214.63333333333333, "training_time_seconds": 42.568}
+{"configuration": "Sparse reward, expanded state", "seed": 2, "evaluation_score_mean": 6.766666666666667, "survival_steps_mean": 413.03333333333336, "training_time_seconds": 60.186}
+{"configuration": "Shaped reward, basic state", "seed": 1, "evaluation_score_mean": 2.533333333333333, "survival_steps_mean": 202.46666666666667, "training_time_seconds": 46.334}
+{"configuration": "Shaped reward, basic state", "seed": 2, "evaluation_score_mean": 2.7, "survival_steps_mean": 206.3, "training_time_seconds": 44.61}
+{
+  "status": "complete",
+  "output": "final_results_20261130"
+}

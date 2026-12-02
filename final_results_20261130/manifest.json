@@ -1,0 +1,56 @@
+{
+  "training_episodes": 10000,
+  "evaluation_episodes_per_seed": 30,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "best_configuration": "Sparse reward, basic state",
+  "weaker_configuration": "Shaped reward, basic state",
+  "video_files": [
+    "videos/best_agent.mp4",
+    "videos/weaker_agent.mp4"
+  ],
+  "configuration_summary": [
+    {
+      "configuration": "Sparse reward, basic state",
+      "seeds": "0,1,2",
+      "training_episodes": 10000,
+      "evaluation_episodes_per_seed": 30,
+      "evaluation_score_mean_across_seeds": 33.32222222222222,
+      "evaluation_score_best_across_seeds": 59,
+      "evaluation_score_median_across_seeds": 32.766666666666666,
+      "evaluation_score_std_across_seeds": 2.884612219054927,
+      "survival_steps_mean_across_seeds": 1735.6111111111113,
+      "pipes_passed_mean_across_seeds": 33.32222222222222,
+      "training_time_seconds_mean": 257.2456666666667
+    },
+    {
+      "configuration": "Sparse reward, expanded state",
+      "seeds": "0,1,2",
+      "training_episodes": 10000,
+      "evaluation_episodes_per_seed": 30,
+      "evaluation_score_mean_across_seeds": 7.622222222222223,
+      "evaluation_score_best_across_seeds": 37,
+      "evaluation_score_median_across_seeds": 6.766666666666667,
+      "evaluation_score_std_across_seeds": 1.476816730106003,
+      "survival_steps_mean_across_seeds": 454.71111111111117,
+      "pipes_passed_mean_across_seeds": 7.622222222222223,
+      "training_time_seconds_mean": 62.86833333333334
+    },
+    {
+      "configuration": "Shaped reward, basic state",
+      "seeds": "0,1,2",
+      "training_episodes": 10000,
+      "evaluation_episodes_per_seed": 30,
+      "evaluation_score_mean_across_seeds": 2.6666666666666665,
+      "evaluation_score_best_across_seeds": 16,
+      "evaluation_score_median_across_seeds": 2.7,
+      "evaluation_score_std_across_seeds": 0.0981306762925317,
+      "survival_steps_mean_across_seeds": 207.80000000000004,
+      "pipes_passed_mean_across_seeds": 2.6666666666666665,
+      "training_time_seconds_mean": 44.504
+    }
+  ]
+}

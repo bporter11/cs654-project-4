@@ -1,0 +1,98 @@
+[
+  {
+    "config": "baseline",
+    "seed": 0,
+    "training_episodes": 10,
+    "evaluation_episodes": 3,
+    "evaluation_score_mean": 0.0,
+    "evaluation_score_best": 0.0,
+    "evaluation_score_median": 0.0,
+    "evaluation_score_std": 0.0,
+    "survival_steps_mean": 0.0,
+    "pipes_passed_mean": 0.0,
+    "training_time_seconds": 0.01668757398147136,
+    "q_states": 428,
+    "evaluation_score_samples": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "learning_curve": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "robustness": null
+  },
+  {
+    "config": "reduced_state",
+    "seed": 0,
+    "training_episodes": 10,
+    "evaluation_episodes": 3,
+    "evaluation_score_mean": 0.0,
+    "evaluation_score_best": 0.0,
+    "evaluation_score_median": 0.0,
+    "evaluation_score_std": 0.0,
+    "survival_steps_mean": 0.0,
+    "pipes_passed_mean": 0.0,
+    "training_time_seconds": 0.01601902605034411,
+    "q_states": 408,
+    "evaluation_score_samples": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "learning_curve": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "robustness": null
+  },
+  {
+    "config": "shaping_distance",
+    "seed": 0,
+    "training_episodes": 10,
+    "evaluation_episodes": 3,
+    "evaluation_score_mean": 0.0,
+    "evaluation_score_best": 0.0,
+    "evaluation_score_median": 0.0,
+    "evaluation_score_std": 0.0,
+    "survival_steps_mean": 0.0,
+    "pipes_passed_mean": 0.0,
+    "training_time_seconds": 0.024333384004421532,
+    "q_states": 804,
+    "evaluation_score_samples": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "learning_curve": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "robustness": null
+  }
+]

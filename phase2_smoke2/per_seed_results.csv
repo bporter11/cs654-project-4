@@ -1,0 +1,4 @@
+config,seed,training_episodes,evaluation_episodes,evaluation_score_mean,evaluation_score_best,evaluation_score_median,evaluation_score_std,survival_steps_mean,pipes_passed_mean,training_time_seconds,q_states
+baseline,0,10,3,0.0,0.0,0.0,0.0,0.0,0.0,0.01668757398147136,428
+reduced_state,0,10,3,0.0,0.0,0.0,0.0,0.0,0.0,0.01601902605034411,408
+shaping_distance,0,10,3,0.0,0.0,0.0,0.0,0.0,0.0,0.024333384004421532,804

@@ -1,0 +1,58 @@
+{
+  "dqn": {
+    "config": "dqn",
+    "seeds": [
+      0
+    ],
+    "n_seeds": 1,
+    "evaluation_score_mean": {
+      "mean": 0.0,
+      "std_across_seeds": 0.0,
+      "ci95_half_width": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "evaluation_score_best": {
+      "mean": 0.0,
+      "std_across_seeds": 0.0,
+      "ci95_half_width": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "evaluation_score_median": {
+      "mean": 0.0,
+      "std_across_seeds": 0.0,
+      "ci95_half_width": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "evaluation_score_std": {
+      "mean": 0.0,
+      "std_across_seeds": 0.0,
+      "ci95_half_width": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "survival_steps_mean": {
+      "mean": 0.0,
+      "std_across_seeds": 0.0,
+      "ci95_half_width": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "pipes_passed_mean": {
+      "mean": 0.0,
+      "std_across_seeds": 0.0,
+      "ci95_half_width": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "training_time_seconds": {
+      "mean": 0.02058986498741433,
+      "std_across_seeds": 0.0,
+      "ci95_half_width": 0.0,
+      "low": 0.02058986498741433,
+      "high": 0.02058986498741433
+    }
+  }
+}

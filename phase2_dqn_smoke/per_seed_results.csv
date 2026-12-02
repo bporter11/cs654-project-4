@@ -1,0 +1,2 @@
+config,seed,training_episodes,evaluation_episodes,evaluation_score_mean,evaluation_score_best,evaluation_score_median,evaluation_score_std,survival_steps_mean,pipes_passed_mean,training_time_seconds,q_states
+dqn,0,5,2,0.0,0.0,0.0,0.0,0.0,0.0,0.02058986498741433,

@@ -1,0 +1,8 @@
+config,n_seeds,metric,mean,std_across_seeds,ci95_half_width,low,high
+dqn,1,evaluation_score_mean,0.0,0.0,0.0,0.0,0.0
+dqn,1,evaluation_score_best,0.0,0.0,0.0,0.0,0.0
+dqn,1,evaluation_score_median,0.0,0.0,0.0,0.0,0.0
+dqn,1,evaluation_score_std,0.0,0.0,0.0,0.0,0.0
+dqn,1,survival_steps_mean,0.0,0.0,0.0,0.0,0.0
+dqn,1,pipes_passed_mean,0.0,0.0,0.0,0.0,0.0
+dqn,1,training_time_seconds,0.02058986498741433,0.0,0.0,0.02058986498741433,0.02058986498741433

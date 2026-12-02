@@ -1,0 +1,21 @@
+{
+  "configs": [
+    "baseline",
+    "reduced_state",
+    "shaping_distance",
+    "shaping_survival",
+    "shaping_balanced",
+    "robustness",
+    "dqn"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "episodes": 20000,
+  "dqn_episodes": 20000,
+  "eval_episodes": 30,
+  "max_steps": 3000,
+  "note": "All values are from real runs in the JupyterHub environment."
+}
